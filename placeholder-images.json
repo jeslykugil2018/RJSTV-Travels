@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-road-trip",
+      "description": "A car driving on a scenic mountain road during sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1700692955799-c23fe7c85159?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzY2VuaWMlMjByb2FkfGVufDB8fHx8MTc2OTYzOTk1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scenic road"
+    },
+    {
+      "id": "car-suv",
+      "description": "A modern white SUV parked in a city.",
+      "imageUrl": "https://images.unsplash.com/photo-1684849311625-b66671fb66d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMHN1dnxlbnwwfHx8fDE3Njk2NjE1MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white suv"
+    },
+    {
+      "id": "car-sedan",
+      "description": "A sleek black sedan on the road.",
+      "imageUrl": "https://images.unsplash.com/photo-1648197295778-433b7bed847d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibGFjayUyMHNlZGFufGVufDB8fHx8MTc2OTY2MTUwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black sedan"
+    },
+    {
+      "id": "car-van",
+      "description": "A spacious passenger van for group travel.",
+      "imageUrl": "https://images.unsplash.com/photo-1758409313902-db8e331f71cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXNzZW5nZXIlMjB2YW58ZW58MHx8fHwxNzY5NTk1NDA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "passenger van"
+    },
+    {
+      "id": "tour-mountains",
+      "description": "A stunning view of snow-capped mountains.",
+      "imageUrl": "https://images.unsplash.com/photo-1576068036336-328de1be1f2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3VudGFpbiUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3Njk1NjI0Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "tour-beach",
+      "description": "A beautiful tropical beach with palm trees.",
+      "imageUrl": "https://images.unsplash.com/photo-1561571994-3c61c554181a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dHJvcGljYWwlMjBiZWFjaHxlbnwwfHx8fDE3Njk2NDUzNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tropical beach"
+    },
+    {
+      "id": "tour-city",
+      "description": "A historic European city street at dusk.",
+      "imageUrl": "https://images.unsplash.com/photo-1466500419182-8602dc906b51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaXR5JTIwc3RyZWV0fGVufDB8fHx8MTc2OTYxNTk0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city street"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "A smiling person.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIwcGVyc29ufGVufDB8fHx8MTc2OTYxMTcxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling person"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "A happy couple.",
+      "imageUrl": "https://images.unsplash.com/photo-1605381942640-0a262ce59788?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoYXBweSUyMGNvdXBsZXxlbnwwfHx8fDE3Njk2MDg5Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy couple"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "A family.",
+      "imageUrl": "https://images.unsplash.com/photo-1603367563698-67012943fd67?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoYXBweSUyMGZhbWlseXxlbnwwfHx8fDE3Njk2MDUzOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy family"
+    }
+  ]
+}
